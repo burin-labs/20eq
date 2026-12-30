@@ -58,7 +58,7 @@ Type `/quit` to bail early; otherwise the candle goes out on its own after 20 tu
 - `harn.toml` — Harn package manifest, including the supported Harn range
 - `.harn-version` — the exact Harn toolchain this repository is verified against
 - `.github/workflows/ci.yml` — package and test verification
-- `CONTRIBUTING.md`, `LICENSE`, `README.md`, `.gitignore` — contributor guide and boilerplate
+- `CONTRIBUTING.md`, `LICENSE-MIT`, `LICENSE-APACHE`, `README.md`, `.gitignore` — contributor guide and boilerplate
 
 ## Develop
 
@@ -78,4 +78,6 @@ No Git hook is required. Editors and agents can format with `harn fmt`, while CI
 
 ## License
 
-MIT — see [LICENSE](./LICENSE). Covers the contents of this repository only. Harn is a separate project under its own dual Apache-2.0/MIT license, and any local LLM weights you point this at are governed by their own terms.
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT license](LICENSE-MIT), at your option. This covers the
+contents of this repository only. Harn is a separate project, dual-licensed the same way, and any local LLM weights you point this at are governed by their own terms.
